@@ -1,6 +1,8 @@
 # Sales-Forecasting-Capstone
 # End-to-End Sales Forecasting Pipeline with Cloud Integration
 
+dashboard links: https://app.powerbi.com/links/M0fIu3SSB9?ctid=b4b62109-b5e5-499a-a5da-97f68d962343&pbi_source=linkShare
+
 ## Project Overview
 
 This capstone project focuses on developing an end-to-end sales forecasting pipeline using Python, machine learning, and Power BI. The objective is to analyze historical retail sales data, identify business trends and seasonal patterns, and forecast future sales demand to support data-driven decision-making.
